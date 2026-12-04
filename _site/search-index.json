@@ -112,8 +112,8 @@
     "dept": "Export-Import Bank of India (India Exim Bank)",
     "qual": "पद आणि specialization नुसार Graduation, Post Graduation / Professional Qualification आणि Manager पदांसाठी संबंधित अनुभव आवश्यक",
     "location": "All India",
-    "status": "ACTIVE",
-    "statusLabel": "अर्ज सुरू",
+    "status": "CLOSING_SOON",
+    "statusLabel": "शेवटची तारीख जवळ",
     "lastDate": "2026-12-11"
   },
   {
